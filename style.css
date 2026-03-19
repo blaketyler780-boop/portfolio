@@ -1,0 +1,197 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* BODY */
+body{
+background:
+linear-gradient(rgba(3,6,15,.85),rgba(3,6,15,.85)),
+url("https://wallpaper-house.com/data/out/4/wallpaper2you_38194.jpg");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+color:white;
+padding-top:100px; /* header space fix */
+}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+position:fixed;
+top:0;
+width:100%;
+z-index:1000;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+}
+
+/* LOGO */
+.logo{
+font-size:28px;
+font-weight:800;
+color:#00f2ff;
+text-decoration:none;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover,
+nav a.active{
+color:#00f2ff;
+}
+
+/* HOME SECTION */
+.home{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+min-height:100vh;
+}
+
+/* PROFILE IMAGE */
+.home img{
+    width:220px;
+    border-radius:50%;
+    border:4px solid #00f2ff;
+    margin-bottom:20px;
+
+    box-shadow:
+        0 0 10px #00f2ff,
+        0 0 30px #00f2ff,
+        0 0 60px rgba(0,242,255,0.5);
+
+    transition:0.3s;
+}
+
+.home img:hover{
+    transform:scale(1.05);
+}
+
+/* TEXT */
+.home h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.home h1 span{
+color:#00f2ff;
+}
+
+.typing{
+font-size:22px;
+margin-bottom:10px;
+}
+
+.typing span::after{
+content:"";
+animation:typing 6s infinite;
+}
+
+@keyframes typing{
+0%{content:"Server Manager";}
+33%{content:"Moderator";}
+66%{content:"Admin";}
+100%{content:"Community Manager";}
+}
+
+.home p{
+max-width:600px;
+opacity:.85;
+margin:10px auto;
+line-height:1.5;
+}
+
+/* ICONS */
+.social-icons{
+margin-top:15px;
+}
+
+.social-icons a{
+margin:0 10px;
+font-size:20px;
+color:white;
+transition:.3s;
+}
+
+.social-icons a:hover{
+color:#00f2ff;
+}
+
+/* BUTTON */
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+border:2px solid #00f2ff;
+border-radius:8px;
+text-decoration:none;
+color:white;
+font-weight:700;
+transition:.3s;
+}
+
+.btn:hover{
+background:#00f2ff;
+color:black;
+box-shadow:0 0 20px #00f2ff;
+}
+
+/* GENERAL SECTIONS */
+.container{
+padding:60px 10%;
+}
+
+.title{
+font-size:30px;
+color:#00f2ff;
+margin-bottom:20px;
+text-align:center;
+}
+
+.card{
+background:rgba(10,15,25,.85);
+padding:25px;
+border-radius:12px;
+margin-bottom:20px;
+text-align:center;
+backdrop-filter:blur(10px);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+nav{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.home h1{
+font-size:32px;
+}
+
+}
